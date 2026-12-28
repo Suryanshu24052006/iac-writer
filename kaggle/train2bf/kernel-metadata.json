@@ -1,0 +1,18 @@
+{
+  "id": "suryanshuchandel/iac-writer-train2bf",
+  "title": "iac-writer train2bf",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "suryanshuchandel/iac-writer-shard0",
+    "suryanshuchandel/iac-writer-shard1",
+    "suryanshuchandel/iac-writer-shard2",
+    "suryanshuchandel/iac-writer-shard3"
+  ]
+}

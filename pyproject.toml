@@ -1,0 +1,21 @@
+[project]
+name = "iac-writer"
+version = "0.1.0"
+description = "Fine-tuning an open model to write Terraform, scored by running it"
+requires-python = ">=3.11"
+dependencies = ["pyarrow"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["kaggle"]

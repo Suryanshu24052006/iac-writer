@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="system-ui,Segoe UI,Arial,sans-serif" role="img" aria-label="Tasks passed out of 183 by model and training data">
+<rect width="760" height="400" fill="#fff"/>
+<text x="24" y="32" font-size="17" font-weight="600" fill="#191919">Checked training data passes the most tasks in every run</text>
+<text x="24" y="53" font-size="13" fill="#666">Terraform tasks passed, out of 183</text>
+<rect x="24" y="70" width="12" height="12" rx="2" fill="#257de0"/><text x="42" y="81" font-size="13" fill="#666">Untrained</text>
+<rect x="123" y="70" width="12" height="12" rx="2" fill="#f47230"/><text x="141" y="81" font-size="13" fill="#666">Trained on ordinary data</text>
+<rect x="327" y="70" width="12" height="12" rx="2" fill="#00b894"/><text x="345" y="81" font-size="13" fill="#666">Trained on checked data</text>
+<line x1="56" x2="736" y1="330.0" y2="330.0" stroke="#e4e4e4"/><text x="48" y="334.0" font-size="12" text-anchor="end" fill="#666">0</text>
+<line x1="56" x2="736" y1="275.0" y2="275.0" stroke="#e4e4e4"/><text x="48" y="279.0" font-size="12" text-anchor="end" fill="#666">20</text>
+<line x1="56" x2="736" y1="220.0" y2="220.0" stroke="#e4e4e4"/><text x="48" y="224.0" font-size="12" text-anchor="end" fill="#666">40</text>
+<line x1="56" x2="736" y1="165.0" y2="165.0" stroke="#e4e4e4"/><text x="48" y="169.0" font-size="12" text-anchor="end" fill="#666">60</text>
+<line x1="56" x2="736" y1="110.0" y2="110.0" stroke="#e4e4e4"/><text x="48" y="114.0" font-size="12" text-anchor="end" fill="#666">80</text>
+<path d="M84.33333333333331 330V204.75q0-4 4-4h46q4 0 4 4V330z" fill="#257de0"/><text x="111.33333333333331" y="193.75" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">47</text>
+<path d="M142.33333333333331 330V279.0q0-4 4-4h46q4 0 4 4V330z" fill="#f47230"/><text x="169.33333333333331" y="268.0" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">20</text>
+<path d="M200.33333333333331 330V171.75q0-4 4-4h46q4 0 4 4V330z" fill="#00b894"/><text x="227.33333333333331" y="160.75" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">59</text>
+<text x="169.33333333333331" y="352" font-size="14" text-anchor="middle" fill="#191919">Qwen3.5-4B</text><text x="169.33333333333331" y="370" font-size="12" text-anchor="middle" fill="#666">Kaggle</text>
+<path d="M311.0 330V270.75q0-4 4-4h46q4 0 4 4V330z" fill="#257de0"/><text x="338.0" y="259.75" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">23</text>
+<path d="M369.0 330V284.5q0-4 4-4h46q4 0 4 4V330z" fill="#f47230"/><text x="396.0" y="273.5" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">18</text>
+<path d="M427.0 330V210.25q0-4 4-4h46q4 0 4 4V330z" fill="#00b894"/><text x="454.0" y="199.25" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">45</text>
+<text x="396.0" y="352" font-size="14" text-anchor="middle" fill="#191919">Qwen3.5-2B</text><text x="396.0" y="370" font-size="12" text-anchor="middle" fill="#666">Kaggle</text>
+<path d="M537.6666666666666 330V259.75q0-4 4-4h46q4 0 4 4V330z" fill="#257de0"/><text x="564.6666666666666" y="248.75" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">27</text>
+<path d="M595.6666666666666 330V279.0q0-4 4-4h46q4 0 4 4V330z" fill="#f47230"/><text x="622.6666666666666" y="268.0" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">20</text>
+<path d="M653.6666666666666 330V226.75q0-4 4-4h46q4 0 4 4V330z" fill="#00b894"/><text x="680.6666666666666" y="215.75" font-size="14" font-weight="600" text-anchor="middle" fill="#191919">39</text>
+<text x="622.6666666666666" y="352" font-size="14" text-anchor="middle" fill="#191919">Qwen3.5-2B</text><text x="622.6666666666666" y="370" font-size="12" text-anchor="middle" fill="#666">laptop</text>
+</svg>
