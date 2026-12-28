@@ -100,7 +100,8 @@ They still fail most tasks. Read the code and run `terraform plan` before using 
 
 Tests (no GPU, Terraform or model needed):
 
-    pip install -e . pytest ruff
+    pip install -e . pytest ruff "moto[server]"
+    curl -fsSL --create-dirs -o data/iac_eval_v2.parquet https://huggingface.co/api/datasets/iac-eval-v2/iac-eval-v2/parquet/default/train/0.parquet
     ruff check .
     pytest
 
